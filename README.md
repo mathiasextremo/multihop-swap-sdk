@@ -1,4 +1,4 @@
-# Multihop Swap SDK
+# Solana Multihop Swap SDK
 
 On-chain Solana program for **circular arbitrage** — an alternative to Jupiter for executing multi-hop token swaps across multiple DEXes in a single atomic transaction.
 
