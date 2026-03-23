@@ -1,0 +1,22 @@
+{
+  "name": "multihop-swap-sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for the Solana Multihop Swap on-chain program — execute multi-hop swaps across 8 DEXes via CPI",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist"],
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@solana/web3.js": "^1.98.0",
+    "@solana/spl-token": "^0.4.9",
+    "bs58": "^6.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.0",
+    "@types/node": "^22.0.0"
+  },
+  "license": "MIT"
+}
